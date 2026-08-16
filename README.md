@@ -113,11 +113,11 @@ The conversion logic handles:
 * TIM3
 * Hardware timer interrupts
 
-<!--
 ## Project Photo
 
-![Dual 74HC595 7-Segment Display](images/dual-74hc595-display.jpg)
--->
+<p align="center">
+    <img width="4032" height="2567" alt="74HC595_7_Segment" src="https://github.com/user-attachments/assets/48d2c80a-1dba-4d3c-8332-feb8874eb6bd" />
+</p>
 
 ## What I Learned
 
